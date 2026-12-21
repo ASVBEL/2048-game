@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>2048</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="title-block">
+        <h1>2048</h1>
+        <p>Join numbers to reach the 2048 tile</p>
+      </div>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">SCORE</span>
+          <span id="score" class="value">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">BEST</span>
+          <span id="best" class="value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <button id="btn-new" class="btn primary">New Game</button>
+      <button id="btn-undo" class="btn" disabled>Undo</button>
+      <button id="btn-theme" class="btn">Theme: Dark</button>
+    </section>
+
+    <section class="board-container" id="board-container" aria-label="2048 game board">
+      <div class="grid-bg" aria-hidden="true">
+        <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        <div class="cell"></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+      </div>
+      <div class="tile-layer" id="tile-layer"></div>
+      <div class="overlay" id="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-title">You Win!</h2>
+          <p id="overlay-text">You reached 2048. Keep going for a higher score or start fresh.</p>
+          <div class="overlay-actions">
+            <button id="btn-continue" class="btn primary">Keep Playing</button>
+            <button id="btn-try-again" class="btn">New Game</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="hint">
+      <span>Arrows / WASD or Swipe to move</span>
+      <span>Z: Undo</span>
+      <span>R: New Game</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
